@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f5f6fa;
+  color: #2f3640;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 2rem 0;
+}
+
+.header {
+  background: #2f3640;
+  color: white;
+  padding: 1rem 0;
+}
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header nav a {
+  color: white;
+  margin-left: 1rem;
+  text-decoration: none;
+  font-weight: 500;
+}
+.header nav a:hover {
+  color: #00a8ff;
+}
+
+.hero {
+  background: linear-gradient(135deg, #00a8ff, #9c88ff);
+  color: white;
+  text-align: center;
+  padding: 5rem 2rem;
+}
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+.hero p {
+  margin-bottom: 1.5rem;
+}
+.btn {
+  display: inline-block;
+  background: #fff;
+  color: #2f3640;
+  padding: 0.7rem 1.5rem;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #2f3640;
+  color: white;
+}
+
+.about, .projects, .contact {
+  margin: 3rem 0;
+}
+h2 {
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+  color: #273c75;
+}
+
+.card {
+  background: white;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background: #2f3640;
+  color: white;
+}
